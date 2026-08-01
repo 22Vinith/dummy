@@ -22,7 +22,7 @@ app.get("/getUsers", async (req, res) => {
     res.send(data);
 });
 
-//POST new user
+//POST new user new data
 app.post("/addUser", async (req, res) => {
     const userObj = req.body;
     console.log(req.body);
