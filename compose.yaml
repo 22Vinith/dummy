@@ -13,21 +13,8 @@ services:
       - mongo-data:/data/db
 
 
-  mongo-express:
-    image: mongo-express
-    container_name: mongo-expresscnt
-    environment:
-      ME_CONFIG_MONGODB_ADMINUSERNAME: admin
-      ME_CONFIG_MONGODB_ADMINPASSWORD: admin
-      ME_CONFIG_MONGODB_SERVER: mongo
-    ports:
-      - "8081:8081"
-    depends_on:
-      - mongo
-
-
   nodeapp:
-    image: docker-testapp-nodeapp:latest
+    image: aerivinith/mynode-application:latest
     container_name: nodeapp
     ports:
       - "5050:5050"
